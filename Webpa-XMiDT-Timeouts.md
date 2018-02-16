@@ -31,7 +31,7 @@ This should be set on a per-machine basis (due to the fact that machines communi
 
 "... time from the end of the request header read to the end of the response write (a.k.a. the lifetime of the ServeHTTP)"
 
-I believe this should follow the exact pattern laid out for [http.server.readtimeout](https://github.com/Comcast/webpa-common/wiki/_new#httpserverreadtimeout-no-limit-by-default-aka-inf)
+I believe this should follow the exact pattern laid out for http.Server.ReadTimeout
 
 ***
 
