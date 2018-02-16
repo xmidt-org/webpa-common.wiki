@@ -5,7 +5,7 @@
 
 ## Server-Side
 
-### **_http.Server.ReadTimeout_**: no limit by default (aka +inf)
+### **_http.Server.ReadTimeout_**: no limit by default
 
 _"...time from when the connection is accepted to when the request body is fully read"_
 
@@ -27,7 +27,7 @@ This should be set on a per-machine basis (due to the fact that machines communi
 
 **Note**: Why the 5s increments? From observation, better behavior is seen if client requests time out before servers do. That is, requests coming from Anteros to Tr1d1um should time out first before the Tr1d1um server does to avoid client-server connections being cut off. `5s` might be enough to include time spent through glitchy/slow networks
 
-### _**http.Server.WriteTimeout**_: no limit by default (aka +inf)
+### _**http.Server.WriteTimeout**_: no limit by default
 
 "... time from the end of the request header read to the end of the response write (a.k.a. the lifetime of the ServeHTTP)"
 
